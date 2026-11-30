@@ -4,32 +4,34 @@ Sistema de gerenciamento e agendamento para barbearia, desenvolvido em C e SQLit
 
 ## 📌 Sobre o projeto
 
-A Barbearia Retro 2000 é um projeto acadêmico desenvolvido com o objetivo de aplicar conhecimentos de programação em C e banco de dados SQLite na criação de uma solução voltada à rotina de uma barbearia.
+O Barbearia Retro 2000 é um projeto acadêmico desenvolvido com o objetivo de aplicar conhecimentos de lógica de programação, linguagem C e banco de dados SQLite na criação de uma solução voltada à rotina de uma barbearia.
+
+## 🚀 Funcionalidades
+
+- Cadastro e gerenciamento de clientes
+- Organização de agendamentos
+- Gerenciamento de informações
+- Utilização de banco de dados SQLite
 
 ## 🛠️ Tecnologias utilizadas
 
 - C
 - SQLite
+- Git
+- GitHub
 
 ## 🎯 Objetivos
 
 - Praticar lógica de programação utilizando C.
 - Trabalhar com banco de dados SQLite.
-- Desenvolver uma solução voltada ao gerenciamento de uma barbearia.
+- Desenvolver uma solução de gerenciamento de serviços.
 - Aplicar conhecimentos adquiridos durante a formação em Análise e Desenvolvimento de Sistemas.
-
-## 📋 Estrutura do projeto
-
-O projeto tem como proposta trabalhar com informações relacionadas à rotina de uma barbearia, utilizando programação em C e banco de dados SQLite.
 
 ## 📚 Aprendizados
 
-Durante o desenvolvimento, foram trabalhados conceitos de programação, organização de código, lógica de programação e utilização de banco de dados para apoiar uma aplicação.
+Durante o desenvolvimento, foram trabalhados conceitos de programação, organização de código, estruturação de funcionalidades e utilização de banco de dados.
 
 ## 👨‍💻 Autor
 
-Matheus Araújo
-
-Estudante de Análise e Desenvolvimento de Sistemas.
-
-Buscando oportunidades na área de Tecnologia da Informação.
+Matheus Araújo  
+Estudante de Análise e Desenvolvimento de Sistemas
